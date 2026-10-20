@@ -1,6 +1,6 @@
-### Packwiz
+### packwiz
 
-- [Inicio](Home)
-- [Primeros pasos](Primeros-pasos)
-- [Importar y exportar](Importar-y-exportar)
-- [Referencia de comandos](Comandos)
+- [User guide](Home)
+- [Getting started](Getting-Started)
+- [Importing and exporting](Importing-and-Exporting)
+- [Command reference](Commands)

@@ -1,26 +1,26 @@
-# Wiki de uso de packwiz
+# packwiz User Guide
 
-Guía práctica para crear, mantener e intercambiar modpacks con Packwiz desde la terminal.
+A practical guide to creating, maintaining, and sharing Minecraft modpacks with packwiz from the command line.
 
-## Navegación
+## Guides
 
-- [Primeros pasos](Primeros-pasos): crear un pack y añadir, actualizar o quitar archivos.
-- [Importar y exportar](Importar-y-exportar): trabajar con packs de CurseForge y Modrinth y vincular archivos entre plataformas.
-- [Referencia de comandos](Comandos): operaciones habituales y opciones globales.
+- [Getting started](Getting-Started): create a pack and add, update, or remove files.
+- [Importing and exporting](Importing-and-Exporting): work with CurseForge and Modrinth packs and link files across platforms.
+- [Command reference](Commands): every command, alias, and global option.
 
-## Cómo organiza un pack
+## How a pack is organized
 
-Ejecuta los comandos desde la carpeta que contiene `pack.toml`. Packwiz mantiene la definición en archivos TOML:
+Run commands from the folder containing `pack.toml`. Packwiz stores pack information in TOML files:
 
-- `pack.toml`: nombre, versión y versiones de Minecraft/modloader.
-- `index.toml`: índice de los archivos del pack.
-- `*.pw.toml`: metadatos de cada archivo externo, como su origen, versión y configuración de actualización.
+- `pack.toml`: the pack name and version, plus its Minecraft and mod-loader versions.
+- `index.toml`: an index of the pack's files.
+- `*.pw.toml`: metadata for each externally managed file, such as its source, version, and update settings.
 
-Puedes versionar esos metadatos y los archivos locales que quieras incluir, por ejemplo configuraciones. No necesitas agregar al repositorio Git los JAR administrados desde CurseForge o Modrinth.
+You can version these metadata files and any local files you want to include, such as configurations. You do not need to add CurseForge- or Modrinth-managed JARs to your Git repository.
 
-Packwiz no instala el juego ni funciona como launcher. Puede exportar el pack para una plataforma o servirlo localmente para pruebas. Para la instalación y actualización automática de jugadores con packwiz-installer, consulta la [guía oficial](https://packwiz.infra.link/tutorials/installing/packwiz-installer/).
+Packwiz does not install the game or act as a launcher. It can export a pack for a platform or serve it locally for testing. For player installation and automatic updates with packwiz-installer, see the [official guide](https://packwiz.infra.link/tutorials/installing/packwiz-installer/).
 
-## Flujo típico
+## Typical workflow
 
 ```sh
 packwiz init
@@ -30,4 +30,4 @@ packwiz update --all
 packwiz modrinth export
 ```
 
-Elige versiones de Minecraft y modloader compatibles con los mods que vas a añadir.
+Choose Minecraft and mod-loader versions that are compatible with the mods you plan to add.
